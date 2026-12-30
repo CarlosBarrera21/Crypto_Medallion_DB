@@ -64,5 +64,4 @@ crypto-medallion-pipeline/
 │   ├── pipeline.png
 │   ├── resumen.png
 │   └── historico.png
-├── .gitignore
 └── README.md
